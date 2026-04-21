@@ -10,7 +10,6 @@
   *{box-sizing:border-box;margin:0;padding:0;}
   body{font-family:'Tajawal',sans-serif;background:var(--bg);color:#1a2a1a;min-height:100vh;}
 
-  /* HEADER */
   .hdr{background:linear-gradient(135deg,#1a3a6a 0%,#6d1a8a 60%,#1a7a4a 100%);color:white;padding:28px 20px 20px;text-align:center;position:relative;overflow:hidden;}
   .hdr::before{content:'🦅';position:absolute;font-size:110px;opacity:0.07;left:-5px;top:-5px;}
   .hdr::after{content:'🦊';position:absolute;font-size:110px;opacity:0.07;right:-5px;bottom:-5px;}
@@ -20,22 +19,18 @@
   .badge-row{display:flex;justify-content:center;gap:10px;margin-top:12px;flex-wrap:wrap;}
   .badge{background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.35);border-radius:20px;padding:4px 14px;font-size:0.82rem;font-weight:700;color:#fff;}
 
-  /* PROGRESS */
   .prog-bar{background:#e8e0f5;padding:10px 20px;display:flex;align-items:center;gap:12px;border-bottom:2px solid #d0c8e8;position:sticky;top:0;z-index:100;}
   .pb-outer{flex:1;background:#d0c8e8;border-radius:10px;height:12px;overflow:hidden;}
   .pb-inner{height:100%;background:linear-gradient(90deg,var(--purp),var(--gold));border-radius:10px;transition:width .5s ease;width:0%;}
   .prog-txt{font-size:.88rem;font-weight:700;color:var(--purp);white-space:nowrap;}
   .score-b{background:var(--purp);color:white;border-radius:14px;padding:3px 12px;font-size:.85rem;font-weight:800;}
 
-  /* LAYOUT */
   .wrap{max-width:920px;margin:0 auto;padding:20px 14px 40px;}
 
-  /* INTRO */
   .intro{background:white;border-radius:16px;padding:20px 24px;margin-bottom:20px;border-right:6px solid var(--gold);box-shadow:var(--sh);}
   .intro h2{color:var(--blue);font-size:1.1rem;margin-bottom:10px;font-weight:800;}
   .intro p{font-size:.95rem;color:#444;line-height:1.85;}
 
-  /* VERSE CARD */
   .vcard{background:white;border-radius:18px;margin-bottom:26px;box-shadow:var(--sh);overflow:hidden;transition:transform .2s;}
   .vcard:hover{transform:translateY(-2px);}
   .vhdr{background:linear-gradient(90deg,#6d1a8a 0%,#1a3a6a 100%);color:white;padding:14px 20px;display:flex;align-items:center;gap:12px;}
@@ -45,7 +40,6 @@
   .slbl{font-size:.76rem;font-weight:800;color:var(--purp);letter-spacing:2px;margin-bottom:12px;display:flex;align-items:center;gap:6px;}
   .slbl::after{content:'';flex:1;height:1px;background:#ddd;}
 
-  /* QUESTION BOX */
   .qbox{background:#faf8ff;border-radius:12px;padding:14px 16px;margin-bottom:14px;border:1.5px solid #ddd8f0;transition:border-color .3s;}
   .qbox.correct{border-color:#22a05e;background:#edfaf3;}
   .qbox.wrong{border-color:var(--red);background:#fdf0ef;}
@@ -57,7 +51,6 @@
   .tc{background:#e8f5e9;color:#1a7a4a;}
   .qtxt{font-size:1rem;font-weight:700;color:#1a1a2e;margin-bottom:10px;line-height:1.7;}
 
-  /* OPTIONS */
   .ogrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
   .obtn{background:white;border:2px solid #d5d0e8;border-radius:10px;padding:8px 12px;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:600;color:#333;cursor:pointer;text-align:right;transition:all .2s;display:flex;align-items:center;gap:8px;}
   .obtn:hover:not(:disabled){border-color:#9c6adc;background:#f7f2ff;transform:scale(1.02);}
@@ -65,9 +58,8 @@
   .obtn.selected-wrong{border-color:var(--red);background:#fdecea;color:var(--red);}
   .obtn.show-correct{border-color:#22a05e;background:#edfaf3;color:#1a7a4a;}
   .obtn:disabled{cursor:not-allowed;}
-  .oi{font-size:.9rem;}
+  .oi{font-size:.9rem;min-width:16px;}
 
-  /* TF */
   .tfrow{display:flex;gap:10px;}
   .tfb{flex:1;border:2px solid #d5d0e8;border-radius:10px;padding:10px;font-family:'Tajawal',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;gap:6px;background:white;}
   .tfb.true-btn:hover:not(:disabled){border-color:#22a05e;background:#edfaf3;color:#1a7a4a;}
@@ -77,24 +69,20 @@
   .tfb.show-correct{border-color:#22a05e;background:#edfaf3;color:#1a7a4a;}
   .tfb:disabled{cursor:not-allowed;}
 
-  /* FEEDBACK */
   .fb{margin-top:8px;padding:8px 12px;border-radius:8px;font-size:.88rem;font-weight:700;display:none;}
   .fb.correct-fb{background:#d4efdf;color:#1a7a4a;display:flex;align-items:center;gap:6px;}
   .fb.wrong-fb{background:#fce4e4;color:var(--red);display:flex;align-items:center;gap:6px;}
 
   .qdiv{border:none;border-top:1px dashed #d0c8e8;margin:12px 0;}
 
-  /* TEACHER BOX */
   .tbox{background:#fff8e6;border:2px dashed var(--gold);border-radius:12px;padding:14px 18px;margin:16px 0 0;font-size:.88rem;color:#5a3e00;line-height:1.8;}
   .tbox strong{color:var(--gold);}
 
-  /* GENERAL SECTION */
   .gcard{background:white;border-radius:18px;margin-bottom:26px;box-shadow:var(--sh);overflow:hidden;}
   .ghdr{background:linear-gradient(90deg,#1a7a4a 0%,#6d1a8a 100%);color:white;padding:16px 22px;}
   .ghdr h3{font-family:'Amiri',serif;font-size:1.25rem;}
   .ghdr p{font-size:.85rem;opacity:.85;margin-top:4px;}
 
-  /* RESULTS */
   .res{background:linear-gradient(135deg,#6d1a8a 0%,#1a3a6a 100%);color:white;border-radius:18px;padding:30px 24px;text-align:center;margin-top:26px;display:none;box-shadow:0 8px 32px rgba(109,26,138,.3);}
   .res h2{font-family:'Amiri',serif;font-size:1.8rem;margin-bottom:14px;}
   .sbig{font-size:4rem;font-weight:900;color:var(--gol);line-height:1;}
@@ -104,7 +92,6 @@
   .rbtn{margin-top:18px;background:var(--gold);color:white;border:none;border-radius:12px;padding:12px 32px;font-family:'Tajawal',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;}
   .rbtn:hover{background:#a07c15;}
 
-  /* NAV */
   .nav{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap;}
   .nb{background:var(--purp);color:white;border:none;border-radius:10px;padding:10px 22px;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:800;cursor:pointer;}
   .nb:hover{background:#8e2ab5;}
@@ -142,7 +129,7 @@
   <p>
     الأسئلة المميزة بـ <span style="background:#fff3cd;border:1.5px solid #c9a227;border-radius:6px;padding:1px 7px;font-size:.82rem;font-weight:900;color:#7a5c00;">⭐ من الاختبار</span> وردت في نماذج الاختبارات النهائية الرسمية.<br>
     كل سؤال إما <b>اختيار من متعدد</b> أو <b>صح وخطأ</b>. اضغط الخيار الصحيح للتغذية الراجعة الفورية ✅<br>
-    <strong>🔄 ملاحظة مهمة:</strong> تم تعديل الكود ليكون ترتيب الخيارات <strong>عشوائياً</strong> في كل مرة يتم تحميل الصفحة أو إعادة ضبط الاجتماع، لمنع توقّع الطلاب للإجابة بناءً على ترتيبها.
+    <strong>🔄 ملاحظة:</strong> ترتيب الخيارات <strong>عشوائي</strong> في كل مرة يتم تحميل الصفحة أو إعادة الضبط، لمنع توقّع الطلاب للإجابة بناءً على موضعها.
   </p>
 </div>
 
@@ -170,11 +157,11 @@
   <button class="rbtn" onclick="resetAll()">🔄 إعادة الاجتماع</button>
 </div>
 
-</div><!-- /wrap -->
+</div>
 
 <script>
 // ============================================================
-// DATA – 11 verses, full questions per verse + general
+// DATA – بدون حروف في الاختيارات
 // ============================================================
 const D=[
   {
@@ -182,17 +169,17 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (دَوْحَةٍ) في البيت؟",
-       o:["أ) نهر كبير","ب) شجرة كبيرة ذات أغصان","ج) جبل شامخ","د) بيت الطائر"],a:"ب) شجرة كبيرة ذات أغصان"},
+       o:["نهر كبير","شجرة كبيرة ذات أغصان","جبل شامخ","بيت الطائر"],a:"شجرة كبيرة ذات أغصان"},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى كلمة (أَوَى) في البيت؟",
-       o:["أ) طار بعيدًا","ب) لجأ واحتمى وسكن","ج) أكل وشرب","د) غنّى وصاح"],a:"ب) لجأ واحتمى وسكن",
+       o:["طار بعيدًا","لجأ واحتمى وسكن","أكل وشرب","غنّى وصاح"],a:"لجأ واحتمى وسكن",
        fb:"أوى = لجأ وسكن – وردت في اختبار بصيغة: معنى (أوى) هو…"},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (جَثَمَ) في البيت؟",
-       o:["أ) طار","ب) جلس وأقام في مكانه","ج) سقط","د) صاح بصوت عالٍ"],a:"ب) جلس وأقام في مكانه"},
+       o:["طار","جلس وأقام في مكانه","سقط","صاح بصوت عالٍ"],a:"جلس وأقام في مكانه"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ما المكان الذي أقام فيه الغراب في البيت الأول؟",
-       o:["أ) على حجر كبير","ب) في غصن شجرة كبيرة","ج) داخل عشّه","د) على سطح البيت"],a:"ب) في غصن شجرة كبيرة",
+       o:["على حجر كبير","في غصن شجرة كبيرة","داخل عشّه","على سطح البيت"],a:"في غصن شجرة كبيرة",
        fb:"الغراب جثم في غصن الدوحة (الشجرة الكبيرة) – ورد السؤال: حدد المكان في البيت الأول."}
     ]
   },
@@ -201,17 +188,17 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى كلمة (النَّهَم) في البيت؟",
-       o:["أ) الكرم","ب) الشراهة والنهم الشديد للأكل","ج) الخوف","د) الفرح"],a:"ب) الشراهة والنهم الشديد للأكل",
+       o:["الكرم","الشراهة والنهم الشديد للأكل","الخوف","الفرح"],a:"الشراهة والنهم الشديد للأكل",
        fb:"النهم = الشراهة – وردت في اختبار 2022 بصيغة: الكلمة بمعنى (الشراهة) هي…"},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (يَهَشُّ) في البيت؟",
-       o:["أ) يبتعد","ب) يُقبل بشغف ويميل بشوق","ج) يخاف","د) يضرب"],a:"ب) يُقبل بشغف ويميل بشوق"},
+       o:["يبتعد","يُقبل بشغف ويميل بشوق","يخاف","يضرب"],a:"يُقبل بشغف ويميل بشوق"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"tf",
        q:"🧠 كان الغراب يحمل جبنةً في منقاره في البيت الثاني؟",a:true,
        fb:"نعم، الجبنة في منقاره – ورد في اختبار: ما الذي يدل على وجود طعام عند الغراب؟"},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:false,ty:"mcq",
        q:"✨ (ذو النَّهَم) في البيت الثاني كناية عن:",
-       o:["أ) اسم علم للغراب","ب) الغراب الشره المتلهف للأكل","ج) الثعلب الجائع","د) صاحب البيت"],a:"ب) الغراب الشره المتلهف للأكل"}
+       o:["اسم علم للغراب","الغراب الشره المتلهف للأكل","الثعلب الجائع","صاحب البيت"],a:"الغراب الشره المتلهف للأكل"}
     ]
   },
   {
@@ -219,18 +206,18 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى عبارة (يُهيجُ حَشاهُ بِمِثلِ الضَّرَمْ)؟",
-       o:["أ) يشعر بالبرد الشديد","ب) تشتعل نار الجوع في بطنه","ج) يشعر بالخوف","د) يريد النوم"],a:"ب) تشتعل نار الجوع في بطنه",
+       o:["يشعر بالبرد الشديد","تشتعل نار الجوع في بطنه","يشعر بالخوف","يريد النوم"],a:"تشتعل نار الجوع في بطنه",
        fb:"الضرم = النار – يهيج حشاه = تضطرم نار الجوع في بطنه – ورد هذا السؤال في اختبارات عدة."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (مُسْتَرْوِحاً) في البيت؟",
-       o:["أ) نائمًا","ب) باحثًا عن الطعام مستنشقًا رائحته","ج) مسرعًا","د) خائفًا"],a:"ب) باحثًا عن الطعام مستنشقًا رائحته"},
+       o:["نائمًا","باحثًا عن الطعام مستنشقًا رائحته","مسرعًا","خائفًا"],a:"باحثًا عن الطعام مستنشقًا رائحته"},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 جمع كلمة (ثَعْلَبٌ) هو:",
-       o:["أ) ثعالبة","ب) ثعالب","ج) الثعلبات","د) أثعلب"],a:"ب) ثعالب",
+       o:["ثعالبة","ثعالب","الثعلبات","أثعلب"],a:"ثعالب",
        fb:"جمع ثعلب = ثعالب – ورد في اختبار بصيغة: جمع كلمة (ثعلب) هو…"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 لماذا جاء الثعلب إلى هذا المكان؟",
-       o:["أ) للاستراحة فقط","ب) يبحث عن طعام وقد أحرق الجوع بطنه","ج) ليزور الغراب","د) يهرب من خطر"],a:"ب) يبحث عن طعام وقد أحرق الجوع بطنه",
+       o:["للاستراحة فقط","يبحث عن طعام وقد أحرق الجوع بطنه","ليزور الغراب","يهرب من خطر"],a:"يبحث عن طعام وقد أحرق الجوع بطنه",
        fb:"الثعلب جاء مستروحًا (شامًا رائحة الطعام) وبطنه تحرقه نار الجوع."}
     ]
   },
@@ -239,17 +226,17 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (حَيَّا) في البيت؟",
-       o:["أ) ضرب","ب) سلّم وألقى التحية","ج) ناداه","د) أخافه"],a:"ب) سلّم وألقى التحية"},
+       o:["ضرب","سلّم وألقى التحية","ناداه","أخافه"],a:"سلّم وألقى التحية"},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
        q:"✨ وضّح الصورة الجمالية في قول الشاعر: (فَحَيَّا الغُرابَ):",
-       o:["أ) تشبيه الثعلب بإنسان","ب) استعارة: جعل الثعلب كأنه إنسان يُسلّم ويُحيّي","ج) طباق بين الضدين","د) تكرار للتأكيد"],a:"ب) استعارة: جعل الثعلب كأنه إنسان يُسلّم ويُحيّي",
+       o:["تشبيه الثعلب بإنسان","استعارة: جعل الثعلب كأنه إنسان يُسلّم ويُحيّي","طباق بين الضدين","تكرار للتأكيد"],a:"استعارة: جعل الثعلب كأنه إنسان يُسلّم ويُحيّي",
        fb:"(حيّا) استعارة – الثعلب جُعل كأنه إنسان يلقي التحية – ورد حرفيًا في اختبار 2023 و2024."},
       {tag:"🖊️ أسلوب",tc:"#6d1a8a",tf:"#f3e8ff",ex:true,ty:"tf",
        q:"🖊️ استخدم الثعلب أسلوب النداء (أيّها) ليُظهر احترامه الزائف للغراب؟",a:true,
        fb:"نعم، (أيُّها الصاحب المحترم) نداء يُوهم باحترام الثعلب للغراب."},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ألقى الثعلب التحية على الغراب وادّعى أنه صاحبه. ما البيت الدال على ذلك؟",
-       o:["أ) البيت الأول","ب) البيت الرابع","ج) البيت الخامس","د) البيت السابع"],a:"ب) البيت الرابع",
+       o:["البيت الأول","البيت الرابع","البيت الخامس","البيت السابع"],a:"البيت الرابع",
        fb:"البيت الرابع: (فحيّا الغراب وقال له: سلام أيها الصاحب المحترم) – ورد حرفيًا في اختبار 2022."}
     ]
   },
@@ -258,21 +245,21 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى كلمة (باهِرُ) في البيت؟",
-       o:["أ) قبيح","ب) رائع ومبهر","ج) سريع","د) صغير"],a:"ب) رائع ومبهر",
+       o:["قبيح","رائع ومبهر","سريع","صغير"],a:"رائع ومبهر",
        fb:"باهر = رائع مبهر – وردت في اختبار: الكلمة مضادة لـ(قبيح) هي… وإجابتها (باهر)."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما مضاد كلمة (ذَمّ) في البيت؟",
-       o:["أ) لوم","ب) نقص","ج) مدح وثناء","د) شتم"],a:"ج) مدح وثناء",
+       o:["لوم","نقص","مدح وثناء","شتم"],a:"مدح وثناء",
        fb:"مضاد (ذَم) = مدح – ورد بهذا الشكل حرفيًا في اختبار 2022."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى كلمة (المَلامِح) في البيت؟",
-       o:["أ) الريش","ب) ملامح الوجه وسمات الجمال","ج) الصوت","د) الطيران"],a:"ب) ملامح الوجه وسمات الجمال"},
+       o:["الريش","ملامح الوجه وسمات الجمال","الصوت","الطيران"],a:"ملامح الوجه وسمات الجمال"},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"tf",
        q:"✨ كلمة (بَديعُ المَلامِح) من ألفاظ الجمال في النص؟",a:true,
        fb:"نعم – ألفاظ الجمال: باهر، بديع، زاهي، جميل – وردت في اختبار: اذكر لفظتين من معجم الجمال."},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ما مضمون البيت الخامس؟",
-       o:["أ) الثعلب يطلب الطعام","ب) الثعلب يمدح شكل الغراب ويصفه بالجمال","ج) الغراب يغني","د) الثعلب يخاف من الغراب"],a:"ب) الثعلب يمدح شكل الغراب ويصفه بالجمال"}
+       o:["الثعلب يطلب الطعام","الثعلب يمدح شكل الغراب ويصفه بالجمال","الغراب يغني","الثعلب يخاف من الغراب"],a:"الثعلب يمدح شكل الغراب ويصفه بالجمال"}
     ]
   },
   {
@@ -280,15 +267,15 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى كلمة (زاهي) في البيت؟",
-       o:["أ) قبيح","ب) ساطع الجمال ومتألق","ج) خفيف","د) مُعتم"],a:"ب) ساطع الجمال ومتألق",
+       o:["قبيح","ساطع الجمال ومتألق","خفيف","مُعتم"],a:"ساطع الجمال ومتألق",
        fb:"زاهي = ساطع متألق – وردت في أسئلة ألفاظ الجمال في اختبارات عدة."},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
        q:"✨ (جَميلٌ مِنَ الرَّأْسِ حَتّى القَدَمْ) أسلوب بلاغي يُفيد:",
-       o:["أ) نفي الجمال","ب) المبالغة في وصف الجمال من أعلاه لأسفله","ج) التشبيه بالإنسان","د) التكرار"],a:"ب) المبالغة في وصف الجمال من أعلاه لأسفله",
+       o:["نفي الجمال","المبالغة في وصف الجمال من أعلاه لأسفله","التشبيه بالإنسان","التكرار"],a:"المبالغة في وصف الجمال من أعلاه لأسفله",
        fb:"المبالغة في وصف الجمال من الرأس للقدم – ورد في اختبار: بم شبّه الشاعر الغراب؟"},
       {tag:"🖊️ أسلوب",tc:"#6d1a8a",tf:"#f3e8ff",ex:true,ty:"mcq",
-       q:"🖊️ (وَريشُكَ زاهي الجَمالِ) الشاعر يصف الثعلب لفظة (زاهي الجمال) للريش. هذا:",
-       o:["أ) حقيقة","ب) مبالغة في المدح لخداع الغراب","ج) توبيخ للغراب","د) وصف دقيق"],a:"ب) مبالغة في المدح لخداع الغراب"},
+       q:"🖊️ (وَريشُكَ زاهي الجَمالِ) الشاعر يصف ريش الغراب بلفظة (زاهي الجمال). هذا:",
+       o:["حقيقة","مبالغة في المدح لخداع الغراب","توبيخ للغراب","وصف دقيق"],a:"مبالغة في المدح لخداع الغراب"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:false,ty:"tf",
        q:"🧠 وصف الثعلبُ الغرابَ بالجمال من الرأس حتى القدم في البيت السادس؟",a:true}
     ]
@@ -298,18 +285,18 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما مضاد كلمة (ناسَبَ) في البيت؟",
-       o:["أ) طابق","ب) لاءم","ج) خالَفَ","د) وافق"],a:"ج) خالَفَ",
+       o:["طابق","لاءم","خالَفَ","وافق"],a:"خالَفَ",
        fb:"مضاد (ناسب) = خالف – ورد حرفيًا في اختبار 2023 و2024: المضاد اللغوي لكلمة (ناسب) هو خالف."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما مضاد كلمة (الحُسْن) في البيت؟",
-       o:["أ) الجمال","ب) الفطنة","ج) القُبْح","د) الذكاء"],a:"ج) القُبْح",
+       o:["الجمال","الفطنة","القُبْح","الذكاء"],a:"القُبْح",
        fb:"مضاد (الحسن) = القبح – ورد في اختبار 2023: مضاد (الحسن) هو القبح."},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"tf",
        q:"✨ يبيّن الثعلب في هذا البيت أن صوت الغراب لا يناسب جمال ريشه؟",a:true,
-       fb:"نعم – هذا البيت هو حيلة الثعلب الكبرى: أغراه بالتغريد ليسقط الجبنة. ورد: اكتب البيت الذي يبيّن الثعلب فيه عدم مناسبة الصوت للشكل."},
+       fb:"نعم – هذا البيت هو حيلة الثعلب الكبرى: أغراه بالتغريد ليسقط الجبنة."},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ما الهدف الحقيقي للثعلب من قول هذا البيت؟",
-       o:["أ) مساعدة الغراب","ب) إغراء الغراب ليفتح فمه فتسقط الجبنة","ج) الاستمتاع بصوت الغراب","د) الهروب من المكان"],a:"ب) إغراء الغراب ليفتح فمه فتسقط الجبنة",
+       o:["مساعدة الغراب","إغراء الغراب ليفتح فمه فتسقط الجبنة","الاستمتاع بصوت الغراب","الهروب من المكان"],a:"إغراء الغراب ليفتح فمه فتسقط الجبنة",
        fb:"الهدف: إغراء الغراب ليفتح فمه ويُغرّد فتسقط الجبنة – هذا هو محور الحكاية."}
     ]
   },
@@ -318,14 +305,14 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 مرادف كلمة (أَفْرَجَ) في البيت:",
-       o:["أ) أغلق","ب) فَتَح","ج) كسر","د) أمسك"],a:"ب) فَتَح",
+       o:["أغلق","فَتَح","كسر","أمسك"],a:"فَتَح",
        fb:"أفرج = فتح – ورد في اختبارات متعددة بصيغة: مرادف (فتح) هو… أو: الكلمة بمعنى (فتح) هي (أفرج)."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما المقصود بـ(فَمٍ أَيِّ فَمْ) في نهاية البيت؟",
-       o:["أ) فم الغراب صغير","ب) فم الثعلب الواسع الكبير الشره","ج) فم إنسان","د) فم الجبنة"],a:"ب) فم الثعلب الواسع الكبير الشره"},
+       o:["فم الغراب صغير","فم الثعلب الواسع الكبير الشره","فم إنسان","فم الجبنة"],a:"فم الثعلب الواسع الكبير الشره"},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
        q:"✨ في (فَمٍ أَيِّ فَمْ) أسلوب تعجب يصف فم الثعلب. ما الذي يوحي به؟",
-       o:["أ) صغر فم الثعلب","ب) ضخامة فم الثعلب واتساعه للإيحاء بشراهته","ج) جمال فم الثعلب","د) خوف الثعلب"],a:"ب) ضخامة فم الثعلب واتساعه للإيحاء بشراهته"},
+       o:["صغر فم الثعلب","ضخامة فم الثعلب واتساعه للإيحاء بشراهته","جمال فم الثعلب","خوف الثعلب"],a:"ضخامة فم الثعلب واتساعه للإيحاء بشراهته"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"tf",
        q:"🧠 فتح الغراب منقاره فسقطت الجبنة من منقاره؟",a:true,
        fb:"نعم – (أفرج منقاره) = فتح منقاره فسقطت الجبنة – ورد: حدد البيت الدال على استجابة الغراب."}
@@ -336,14 +323,14 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى (ذو الدِّهاء) في البيت؟",
-       o:["أ) ذو القوة","ب) ذو الفطنة والمكر والاحتيال","ج) ذو الجوع","د) ذو الطيران"],a:"ب) ذو الفطنة والمكر والاحتيال",
-       fb:"ذو الدهاء = صاحب الفطنة والمكر – وردت في اختبار الدور الثاني 2024: الكلمة بمعنى (ذو الفطنة والمكر) هي (ذو الدهاء)."},
+       o:["ذو القوة","ذو الفطنة والمكر والاحتيال","ذو الجوع","ذو الطيران"],a:"ذو الفطنة والمكر والاحتيال",
+       fb:"ذو الدهاء = صاحب الفطنة والمكر – وردت في اختبار الدور الثاني 2024."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى (اللُّقَمْ) في البيت؟",
-       o:["أ) الأحجار","ب) قطع الطعام (جمع لُقمة)","ج) الأسماء","د) الأوراق"],a:"ب) قطع الطعام (جمع لُقمة)"},
+       o:["الأحجار","قطع الطعام (جمع لُقمة)","الأسماء","الأوراق"],a:"قطع الطعام (جمع لُقمة)"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ما صفة الثعلب كما وردت في البيت التاسع؟",
-       o:["أ) القوي الجبار","ب) ذو الدهاء والفطنة والمكر","ج) الكريم السخي","د) الجميل الوسيم"],a:"ب) ذو الدهاء والفطنة والمكر",
+       o:["القوي الجبار","ذو الدهاء والفطنة والمكر","الكريم السخي","الجميل الوسيم"],a:"ذو الدهاء والفطنة والمكر",
        fb:"ذو الدهاء – ورد في اختبار: ما الصفة التي أطلقها الشاعر على الثعلب؟"},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:false,ty:"tf",
        q:"✨ كلمة (ذو الدهاء) كناية عن الثعلب وصفاته الماكرة دون ذكر اسمه؟",a:true}
@@ -354,16 +341,16 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى (يَقْرَعُ سِنَّ النَّدَمْ)؟",
-       o:["أ) يضرب أسنانه","ب) يندم ويتأسف شديدًا على ما فعل","ج) يأكل بشدة","د) يغني بصوت عالٍ"],a:"ب) يندم ويتأسف شديدًا على ما فعل",
+       o:["يضرب أسنانه","يندم ويتأسف شديدًا على ما فعل","يأكل بشدة","يغني بصوت عالٍ"],a:"يندم ويتأسف شديدًا على ما فعل",
        fb:"يقرع سن الندم = كناية عن شدة الندم والتأسف – ورد في كتاب الطالب وأسئلة الاختبارات."},
       {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
        q:"✨ في قوله (كادَ الغُرابُ يَذوبُ حَياءً) شبّه الشاعر الغراب بـ:",
-       o:["أ) شيء جامد","ب) شيء مادي يذوب من شدة الخجل (استعارة)","ج) إنسان يبكي","د) نار تشتعل"],a:"ب) شيء مادي يذوب من شدة الخجل (استعارة)",
-       fb:"شبّه الغراب بشيء مادي يذوب من الخجل – ورد في اختبار: بم شبّه الشاعر الغراب في شطر البيت الأول؟"},
+       o:["شيء جامد","شيء مادي يذوب من شدة الخجل (استعارة)","إنسان يبكي","نار تشتعل"],a:"شيء مادي يذوب من شدة الخجل (استعارة)",
+       fb:"شبّه الغراب بشيء مادي يذوب من الخجل – ورد في اختبار."},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 كيف كان شعور الغراب بعد أن سقطت جبنته؟",
-       o:["أ) سعيدًا","ب) غاضبًا من الثعلب","ج) مليئًا بالحياء والندم","د) خائفًا"],a:"ج) مليئًا بالحياء والندم",
-       fb:"الغراب كاد يذوب حياءً وندم على غفلته – ورد: بم شعر الغراب بعد أن أخذ الثعلب الجبنة؟"},
+       o:["سعيدًا","غاضبًا من الثعلب","مليئًا بالحياء والندم","خائفًا"],a:"مليئًا بالحياء والندم",
+       fb:"الغراب كاد يذوب حياءً وندم على غفلته."},
       {tag:"🖊️ أسلوب",tc:"#6d1a8a",tf:"#f3e8ff",ex:false,ty:"tf",
        q:"🖊️ (يَقْرَعُ سِنَّ النَّدَمْ) كناية عن شدة الندم؟",a:true}
     ]
@@ -373,73 +360,73 @@ const D=[
     qs:[
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
        q:"💬 ما معنى كلمة (يُمَلَّقَ) في البيت؟",
-       o:["أ) يتكلم","ب) يُخدع بالمديح والإطراء الكاذب","ج) يأكل","د) يطير"],a:"ب) يُخدع بالمديح والإطراء الكاذب",
+       o:["يتكلم","يُخدع بالمديح والإطراء الكاذب","يأكل","يطير"],a:"يُخدع بالمديح والإطراء الكاذب",
        fb:"يُملَّق = يُخدع بالمديح والتملق – ورد في أسئلة كتاب الطالب والاختبارات."},
       {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:false,ty:"mcq",
        q:"💬 ما معنى (أَقْسَمَ) في البيت؟",
-       o:["أ) طار","ب) حلف وعاهد","ج) بكى","د) صاح"],a:"ب) حلف وعاهد"},
+       o:["طار","حلف وعاهد","بكى","صاح"],a:"حلف وعاهد"},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
        q:"🧠 ما الدلالة من قول الشاعر (وَلكِنْ تَأَخَّرَ ذاكَ القَسَمْ)؟",
-       o:["أ) أن الغراب وفّى بقسمه","ب) أن الغراب تأخر في الندم (أي لم ينفعه القسم إذ جاء بعد الضرر)","ج) أن الثعلب حلف","د) أن الجبنة عادت للغراب"],a:"ب) أن الغراب تأخر في الندم (أي لم ينفعه القسم إذ جاء بعد الضرر)",
+       o:["أن الغراب وفّى بقسمه","أن الغراب تأخر في الندم (جاء بعد الضرر)","أن الثعلب حلف","أن الجبنة عادت للغراب"],a:"أن الغراب تأخر في الندم (جاء بعد الضرر)",
        fb:"تأخّر القسم = جاء بعد فوات الأوان – هذا هو الدرس الأخلاقي للقصيدة."},
       {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"tf",
        q:"🧠 العبرة من القصيدة: لا تنخدع بالمديح والإطراء الكاذب؟",a:true,
        fb:"نعم – العبرة: الحذر من التملق والمديح الكاذب – ورد في اختبار: ما العبرة المستفادة؟"},
       {tag:"🖊️ أسلوب",tc:"#6d1a8a",tf:"#f3e8ff",ex:false,ty:"mcq",
        q:"🖊️ ما الأسلوب في قوله (أَقْسَمَ أَنْ لَنْ يُمَلَّقَ)؟",
-       o:["أ) أسلوب استفهام","ب) أسلوب قسم وتأكيد","ج) أسلوب نهي","د) أسلوب أمر"],a:"ب) أسلوب قسم وتأكيد"}
+       o:["أسلوب استفهام","أسلوب قسم وتأكيد","أسلوب نهي","أسلوب أمر"],a:"أسلوب قسم وتأكيد"}
     ]
   }
 ];
 
-// General questions
+// الأسئلة العامة – بدون حروف
 const GQ=[
   {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
    q:"💬 [عام] مرادف كلمة (أفرج) الواردة في القصيدة هو:",
-   o:["أ) أغلق","ب) فَتَح","ج) كسر","د) أمسك"],a:"ب) فَتَح",
-   fb:"أفرج = فتح – ورد في اختبارات 2023 و2024 و2022 بهذه الصيغة."},
+   o:["أغلق","فَتَح","كسر","أمسك"],a:"فَتَح",
+   fb:"أفرج = فتح – ورد في اختبارات 2023 و2024 و2022."},
   {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
    q:"💬 [عام] كلمة (ذو الدهاء) في القصيدة تعني:",
-   o:["أ) ذو القوة","ب) ذو الفطنة والمكر والاحتيال","ج) ذو الجوع","د) ذو الجمال"],a:"ب) ذو الفطنة والمكر والاحتيال",
+   o:["ذو القوة","ذو الفطنة والمكر والاحتيال","ذو الجوع","ذو الجمال"],a:"ذو الفطنة والمكر والاحتيال",
    fb:"ذو الدهاء = صاحب الفطنة والاحتيال – ورد في اختبار الدور الثاني 2024."},
   {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
    q:"💬 [عام] مضاد كلمة (ذَمّ) في القصيدة هو:",
-   o:["أ) لوم","ب) نقص","ج) مدح","د) شتم"],a:"ج) مدح",
+   o:["لوم","نقص","مدح","شتم"],a:"مدح",
    fb:"مضاد ذَم = مدح – ورد في اختبار 2022."},
   {tag:"📖 معجم",tc:"#2a5cb8",tf:"#e3f0ff",ex:true,ty:"mcq",
    q:"💬 [عام] الكلمة الواردة في القصيدة بمعنى (الشراهة) هي:",
-   o:["أ) الضرم","ب) الحشا","ج) النهم","د) الدهاء"],a:"ج) النهم",
-   fb:"النهم = الشراهة – ورد في اختبار 2022 بصيغة: الكلمة بمعنى (الشراهة) هي…"},
+   o:["الضرم","الحشا","النهم","الدهاء"],a:"النهم",
+   fb:"النهم = الشراهة – ورد في اختبار 2022."},
   {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
    q:"✨ [عام] استخرج من البيتين الخامس والسادس مفردتين من ألفاظ الجمال:",
-   o:["أ) أوى – جثم","ب) باهر – زاهي","ج) النهم – الضرم","د) القسم – الندم"],a:"ب) باهر – زاهي",
+   o:["أوى – جثم","باهر – زاهي","النهم – الضرم","القسم – الندم"],a:"باهر – زاهي",
    fb:"ألفاظ الجمال: باهر، بديع، زاهي، جميل – ورد في اختبار الدور الثاني 2024."},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
    q:"🧠 [عام] ما الفكرة العامة لقصيدة الغراب والثعلب؟",
-   o:["أ) وصف جمال الغراب","ب) الثعلب يخدع الغراب بالمديح الكاذب فيأخذ جبنته","ج) الغراب يغني","د) الثعلب والغراب أصدقاء"],a:"ب) الثعلب يخدع الغراب بالمديح الكاذب فيأخذ جبنته",
-   fb:"الفكرة العامة: الثعلب الماكر يخدع الغراب الغافل بالمدح الزائف ليأخذ طعامه – ورد في اختبار."},
+   o:["وصف جمال الغراب","الثعلب يخدع الغراب بالمديح الكاذب فيأخذ جبنته","الغراب يغني","الثعلب والغراب أصدقاء"],a:"الثعلب يخدع الغراب بالمديح الكاذب فيأخذ جبنته",
+   fb:"الفكرة العامة: الثعلب الماكر يخدع الغراب الغافل بالمدح الزائف ليأخذ طعامه."},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
    q:"🧠 [عام] ما العبرة المستفادة من القصيدة؟",
-   o:["أ) الجمال الخارجي أهم من الداخلي","ب) الحذر من التملق والمديح الكاذب","ج) يجب مشاركة الطعام","د) الثعلب أذكى من الغراب دائمًا"],a:"ب) الحذر من التملق والمديح الكاذب",
+   o:["الجمال الخارجي أهم من الداخلي","الحذر من التملق والمديح الكاذب","يجب مشاركة الطعام","الثعلب أذكى من الغراب دائمًا"],a:"الحذر من التملق والمديح الكاذب",
    fb:"العبرة: الحذر من التملق والمديح الكاذب – ورد في اختبار: ما العبرة المستفادة؟"},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
    q:"🧠 [عام] وصف الثعلب الغراب بصفات جميلة. اذكر اثنتين:",
-   o:["أ) خائف ومرتعش","ب) باهر الشكل وزاهي الريش","ج) سريع وقوي","د) حكيم وعاقل"],a:"ب) باهر الشكل وزاهي الريش",
+   o:["خائف ومرتعش","باهر الشكل وزاهي الريش","سريع وقوي","حكيم وعاقل"],a:"باهر الشكل وزاهي الريش",
    fb:"صفات الثعلب للغراب: باهر الشكل، بديع الملامح، زاهي الريش، جميل – ورد في اختبارات عدة."},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"tf",
    q:"🧠 [عام] القصيدة تنتمي إلى الشعر القصصي (حكاية شعرية)؟",a:true,
-   fb:"نعم – هي قصة شعرية (حكاية شعرية) – ورد في اختبار الدور الثاني 2024: ينتمي هذا النص إلى: القصة الشعرية."},
+   fb:"نعم – هي قصة شعرية – ورد في اختبار الدور الثاني 2024."},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
    q:"🧠 [عام] من هو مؤلف القصيدة الأصلي؟",
-   o:["أ) أحمد الفارسي","ب) لافونتين (شاعر فرنسي) – ترجمها نيقولا أبو هنا","ج) نيقولا أبو هنا","د) شاعر عُماني"],a:"ب) لافونتين (شاعر فرنسي) – ترجمها نيقولا أبو هنا",
-   fb:"لافونتين شاعر فرنسي – ترجمها نيقولا أبو هنا – ورد في كتاب الطالب وبعض الاختبارات."},
+   o:["أحمد الفارسي","لافونتين (شاعر فرنسي) – ترجمها نيقولا أبو هنا","نيقولا أبو هنا","شاعر عُماني"],a:"لافونتين (شاعر فرنسي) – ترجمها نيقولا أبو هنا",
+   fb:"لافونتين شاعر فرنسي – ترجمها نيقولا أبو هنا – ورد في كتاب الطالب."},
   {tag:"🧠 فهم",tc:"#1a7a4a",tf:"#e8f5e9",ex:true,ty:"mcq",
    q:"🧠 [عام] ما البيت الدال على وجود طعام عند الغراب؟",
-   o:["أ) البيت الأول","ب) البيت الثاني","ج) البيت الثالث","د) البيت الرابع"],a:"ب) البيت الثاني",
+   o:["البيت الأول","البيت الثاني","البيت الثالث","البيت الرابع"],a:"البيت الثاني",
    fb:"البيت الثاني: (وكانت بمنقاره جبنة) – ورد حرفيًا في اختبار."},
   {tag:"✨ جمال",tc:"#c86a00",tf:"#fff3e0",ex:true,ty:"mcq",
    q:"✨ [عام] وضّح الصورة الجمالية في قوله: (فَحَيَّا الغُرابَ):",
-   o:["أ) تشبيه","ب) استعارة: الثعلب كأنه إنسان يُسلّم","ج) طباق","د) تكرار"],a:"ب) استعارة: الثعلب كأنه إنسان يُسلّم",
+   o:["تشبيه","استعارة: الثعلب كأنه إنسان يُسلّم","طباق","تكرار"],a:"استعارة: الثعلب كأنه إنسان يُسلّم",
    fb:"استعارة – الثعلب صُوِّر كأنه إنسان يُلقي التحية – ورد حرفيًا في اختبار 2023."}
 ];
 
@@ -450,18 +437,19 @@ let total=0,answered=0,correct=0;
 D.forEach(v=>total+=v.qs.length);
 total+=GQ.length;
 const AM={};
+
 function buildAM(){
   D.forEach((v,vi)=>v.qs.forEach((q,qi)=>{AM[`v${vi}_${qi}`]=q;}));
   GQ.forEach((q,i)=>{AM[`g${i}`]=q;});
 }
 
-// --- دالة خلط المصفوفة (Fisher–Yates) ---
-function shuffleArray(arr) {
-    for (let i = arr.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [arr[i], arr[j]] = [arr[j], arr[i]];
-    }
-    return arr;
+// دالة خلط المصفوفة (Fisher–Yates)
+function shuffleArray(arr){
+  for(let i=arr.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+  return arr;
 }
 
 // ============================================================
@@ -470,22 +458,26 @@ function shuffleArray(arr) {
 function qBox(id,q){
   let exam=q.ex?`<span class="exam-tag">⭐ من الاختبار</span><br>`:'';
   let inner='';
+
   if(q.ty==='mcq'){
-    // خلط الخيارات
-    const shuffledOpts = shuffleArray([...q.o]);
-    inner=`<div class="ogrid">${shuffledOpts.map((optText) => {
-        // استخدام النص للتعريف
-        return `<button class="obtn" id="${id}_opt_${optText.replace(/\s+/g, '_').replace(/[()]/g, '')}" onclick="doMCQ('${id}', '${optText.replace(/'/g, "\\'")}', '${q.a.replace(/'/g, "\\'")}')"><span class="oi"></span>${optText}</button>`;
-    }).join('')}</div>`;
+    // نحفظ الإجابة الصحيحة ونخلط نسخة من الخيارات
+    const shuffledOpts=shuffleArray([...q.o]);
+    const btns=shuffledOpts.map(opt=>{
+      // نُشفّر النص لتمريره بأمان عبر onclick
+      const enc=encodeURIComponent(opt);
+      const encA=encodeURIComponent(q.a);
+      return `<button class="obtn" data-val="${enc}" onclick="doMCQ('${id}',decodeURIComponent(this.dataset.val),decodeURIComponent('${encA}'))"><span class="oi"></span>${opt}</button>`;
+    }).join('');
+    inner=`<div class="ogrid">${btns}</div>`;
   } else {
     inner=`<div class="tfrow"><button class="tfb true-btn" id="${id}_T" onclick="doTF('${id}',true)">✅ صواب</button><button class="tfb false-btn" id="${id}_F" onclick="doTF('${id}',false)">❌ خطأ</button></div>`;
   }
-  // تحديد الفئة الخاصة بالوسم
-  let tagClass = 'tc';
-  if (q.tag.includes('معجم')) tagClass = 'tv';
-  else if (q.tag.includes('جمال')) tagClass = 'tb';
-  else if (q.tag.includes('أسلوب')) tagClass = 'ts';
-  
+
+  let tagClass='tc';
+  if(q.tag.includes('معجم')) tagClass='tv';
+  else if(q.tag.includes('جمال')) tagClass='tb';
+  else if(q.tag.includes('أسلوب')) tagClass='ts';
+
   return `<div class="qbox" id="${id}_b">${exam}<span class="qtype ${tagClass}">${q.tag}</span><div class="qtxt">${q.q}</div>${inner}<div class="fb" id="${id}_f"></div></div>`;
 }
 
@@ -502,46 +494,41 @@ function render(){
     c.innerHTML=`<div class="vhdr"><div class="vnum">${v.n}</div><div class="vtxt">${v.t}</div></div><div class="qsec"><div class="slbl">أسئلة البيت ${v.n}</div>${qh}<div class="tbox"><strong>💡 للمعلم:</strong> اقرأ البيت بصوت واضح مع الطلاب، وناقش معناه قبل الإجابة.</div></div>`;
     av.appendChild(c);
   });
+
   const gq=document.getElementById('gq');
-  gq.innerHTML=GQ.map((q,i)=>{let s=i<GQ.length-1?'<hr class="qdiv">':'';return qBox(`g${i}`,q)+s;}).join('')+`<div class="tbox"><strong>💡 للمعلم:</strong> هذه الأسئلة الأكثر تكرارًا في الاختبارات النهائية. راجعها بعناية مع طلابك.</div>`;
+  gq.innerHTML=GQ.map((q,i)=>{
+    let s=i<GQ.length-1?'<hr class="qdiv">':'';
+    return qBox(`g${i}`,q)+s;
+  }).join('')+`<div class="tbox"><strong>💡 للمعلم:</strong> هذه الأسئلة الأكثر تكرارًا في الاختبارات النهائية. راجعها بعناية مع طلابك.</div>`;
   updP();
 }
 
-function doMCQ(id, chosenText, correctText){
+function doMCQ(id, chosen, correct_ans){
   const b=document.getElementById(`${id}_b`);
   if(b.dataset.done)return;
-  b.dataset.done='1';answered++;
-  
-  const parentGrid = b.querySelector('.ogrid');
-  const btns = parentGrid.querySelectorAll('.obtn');
-  btns.forEach(btn => btn.disabled = true);
-  
-  const chosenBtn = Array.from(btns).find(btn => btn.textContent.trim() === chosenText);
-  const correctBtn = Array.from(btns).find(btn => btn.textContent.trim() === correctText);
+  b.dataset.done='1';
+  answered++;
+
+  const btns=b.querySelectorAll('.obtn');
+  btns.forEach(btn=>btn.disabled=true);
+
+  const chosenBtn=Array.from(btns).find(btn=>decodeURIComponent(btn.dataset.val)===chosen);
+  const correctBtn=Array.from(btns).find(btn=>decodeURIComponent(btn.dataset.val)===correct_ans);
   const fb=document.getElementById(`${id}_f`);
   const q=AM[id];
-  
-  if(chosenText === correctText){
+
+  if(chosen===correct_ans){
     correct++;
-    if(chosenBtn) {
-        chosenBtn.classList.add('selected-correct');
-        chosenBtn.querySelector('.oi').textContent='✅ ';
-    }
+    if(chosenBtn){chosenBtn.classList.add('selected-correct');chosenBtn.querySelector('.oi').textContent='✅';}
     b.classList.add('correct');
     fb.className='fb correct-fb';
     fb.innerHTML='✅ إجابة صحيحة! أحسنت.';
   } else {
-    if(chosenBtn) {
-        chosenBtn.classList.add('selected-wrong');
-        chosenBtn.querySelector('.oi').textContent='❌ ';
-    }
-    if(correctBtn) {
-        correctBtn.classList.add('show-correct');
-        correctBtn.querySelector('.oi').textContent='✅ ';
-    }
+    if(chosenBtn){chosenBtn.classList.add('selected-wrong');chosenBtn.querySelector('.oi').textContent='❌';}
+    if(correctBtn){correctBtn.classList.add('show-correct');correctBtn.querySelector('.oi').textContent='✅';}
     b.classList.add('wrong');
     fb.className='fb wrong-fb';
-    const fbTxt=(q&&q.fb)?q.fb:`الإجابة الصحيحة: ${correctText}`;
+    const fbTxt=(q&&q.fb)?q.fb:`الإجابة الصحيحة: ${correct_ans}`;
     fb.innerHTML=`❌ ${fbTxt}`;
   }
   updP();
@@ -550,7 +537,8 @@ function doMCQ(id, chosenText, correctText){
 function doTF(id,ch){
   const b=document.getElementById(`${id}_b`);
   if(b.dataset.done)return;
-  b.dataset.done='1';answered++;
+  b.dataset.done='1';
+  answered++;
   const q=AM[id],ans=q.a;
   const t=document.getElementById(`${id}_T`),f=document.getElementById(`${id}_F`);
   t.disabled=true;f.disabled=true;
@@ -583,10 +571,16 @@ function showRes(){
   else if(p>=75){e='🥇👏';t='جيد جدًا! استمر في التميز!';}
   else if(p>=60){e='🥈😊';t='جيد! يمكنك التحسّن!';}
   else{e='📚💪';t='راجع الدرس مرة أخرى – أنت قادر!';}
-  document.getElementById('re').textContent=e;document.getElementById('rt').textContent=t;
+  document.getElementById('re').textContent=e;
+  document.getElementById('rt').textContent=t;
 }
 
-function resetAll(){answered=0;correct=0;document.getElementById('rs').style.display='none';render();window.scrollTo({top:0,behavior:'smooth'});}
+function resetAll(){
+  answered=0;correct=0;
+  document.getElementById('rs').style.display='none';
+  render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
 
 buildAM();render();
 </script>
